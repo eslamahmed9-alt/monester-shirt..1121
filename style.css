@@ -1,0 +1,93 @@
+      .header {
+        background-color: #000000;
+        margin: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5px;
+         font-family: "UnifrakturMaguntia"
+        , cursive;
+
+         font-weight: 400;
+         font-style: normal;
+      }
+      .log { color: white; 
+        background-color:#00a000 ;
+        border: none;
+        padding: 5px 10px;
+        cursor: pointer;
+        border-style: solid;
+        border-width: 2px;
+        border-color: black;
+        border-radius: 8px;
+      }
+      .log:hover {
+        background-color:#004d00 ;
+      }
+      body {
+        margin: 0;
+      }
+      .second {
+        background-color: #000000;
+        color: white;
+        padding: 10px;
+        display: flex; 
+        justify-content:space-between;  
+        padding: 15px 20px;
+        align-items: center;
+        border-radius :0 0 50px 50px;
+    }
+    .button-search input {
+    border-radius: 8px;
+    border-style: none;
+    padding:5px 15px;
+    }
+    .button-search button{
+    border-radius: 8px;
+    border-style: none;
+    padding:5px 15px;
+    background-color: #004d00;
+    color: white;
+    cursor: pointer;
+    }
+   .button-search button:hover {
+        background-color: black;
+    position: absolute;
+    }
+    .img{ border-style: solid;
+    border-width: 5px;
+    border-color: black;
+    border-radius: 8px;
+    }
+.mooon{ color : rgb(0, 0, 0);
+  
+    font-style: normal;
+    font-size: 20px; 
+     text-align: right;
+
+}
+.shirt{ border-style: solid;
+    border-width: 5px;
+    border-color: black;
+    border-radius: 8px;
+    margin: 10px;
+display: inline-block ;}
+.crr{ text-align: center;
+    font-family: "UnifrakturMaguntia"
+    , cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #a6a6a6;
+}
+.crr button{ border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.crr button:hover{ background-color: #1d1f1d;
+    color: white;
+}
